@@ -1,0 +1,119 @@
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: hsl(204, 43%, 93%);
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  height: 100vh;
+  margin: 0;
+}
+
+.card {
+  background: white;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  width: 650px;
+  overflow: hidden;
+}
+
+/* الجزء العلوي */
+.focus {
+  padding: 2rem;
+  background: white;
+}
+
+.focus h3 {
+  color: hsl(179, 62%, 43%);
+  margin-bottom: 10px;
+}
+
+.focus h5 {
+  color: hsl(71, 73%, 54%);
+  margin: 0;
+  font-weight: 600;
+}
+
+.focus p {
+  color: hsl(218, 22%, 67%);
+  line-height: 1.6;
+  margin-top: 10px;
+}
+
+/* الجزء السفلي */
+.card-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  color: white;
+}
+
+/* القسم الأيسر */
+.content-left {
+  background: hsl(179, 62%, 43%);
+  padding: 2rem;
+}
+
+.content-left h3 {
+  margin: 0;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.content-left h2 {
+  font-size: 2rem;
+  margin: 1rem 0 0.5rem;
+}
+
+.content-left h2 span {
+  font-size: 1rem;
+  color: hsl(204, 43%, 90%);
+  font-weight: normal;
+}
+
+.content-left p {
+  color: hsl(204, 43%, 90%);
+  margin: 0.5rem 0 1.5rem;
+}
+
+.btn {
+  width: 100%;
+  background-color: hsl(71, 73%, 54%);
+  color: white;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: hsl(71, 73%, 60%);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* القسم الأيمن */
+.content-right {
+  background: hsl(179, 47%, 52%);
+  padding: 2rem;
+}
+
+.content-right h3 {
+  margin-top: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.content-right ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+.content-right li {
+  color: hsl(204, 43%, 90%);
+  line-height: 1.8;
+  font-size: 0.95rem;
+}
